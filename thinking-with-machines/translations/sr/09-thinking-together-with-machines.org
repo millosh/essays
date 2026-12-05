@@ -1,0 +1,193 @@
+#+TITLE: Zajedničko mišljenje s mašinama — Od individualnog kognitivnog proširenja do kolektivne kognitivne organizacije
+#+AUTHOR: Milos Rancic
+#+LANGUAGE: sr
+#+DATE: 2026-12-05
+#+OPTIONS: toc:nil
+
+Srpski prevod devetog eseja iz serije /Thinking with Machines/.
+Kanonski izvornik: [[https://github.com/millosh/shs/blob/main/essays/thinking-with-machines/09-thinking-together-with-machines.org][Thinking Together with Machines]].
+Mesto daljeg razvoja: [[https://github.com/millosh/shs/tree/main/essays][SHS — eseji]].
+
+* Uvod: Problem koji nisam predvideo
+
+Već otprilike pola godine razvijam način rada s veštačkom inteligencijom koji se sve više razlikuje od onoga što bih ranije nazvao korišćenjem računara. Tokom poslednjeg meseca taj proces se znatno ubrzao. Uporedo s tim, moj prijatelj Bojan razvija sopstveni način rada sa VI. U novije vreme, naši pojedinačni razvojni procesi počeli su da se susreću u zajedničkoj aktivnosti.
+
+Sada smo suočeni s neobičnim problemom. Želimo da nam se pridruže i drugi prijatelji, za početak Iggy i Katarina. Međutim, sve je teže objasniti čemu bi se zapravo pridružili. Bojan i ja se razumemo bez potrebe da objašnjavamo mnoge međukorake. Isto objašnjenje, upućeno nekome ko nije prošao kroz taj proces, verovatno neće imati isto značenje.
+
+Ono što ovaj problem čini naročito zanimljivim jeste to što mogu da zamislim sebe na drugoj strani razgovora. Da je neko pokušao da mi sve ovo objasni pre šest meseci, pretpostavljam da bi imao gotovo iste teškoće. Čak bi mi i pre mesec dana veliki deo onoga što sada radimo bio znatno manje razumljiv.
+
+U prvom eseju ove serije pisao sam o nastajanju nove kognitivne podele i o novoj ulozi tumača. Tada je pitanje prvenstveno bilo kako naučiti ljude da strukturno misle uz pomoć veštačke inteligencije. Sada se u praksi susrećem sa srodnim problemom, ali na drugom nivou: kako ljudi koji su razvili sopstvene kognitivne prakse posredovane mašinama počinju da misle zajedno i kako drugi ulaze u takav proces kada je on već u toku?
+
+* Od interakcije do trajne kognitivne prakse
+
+Osoba koja od sistema veštačke inteligencije zatraži da napiše mejl koristila je veštačku inteligenciju. Osoba koja s njim nekoliko sati raspravlja o filozofskom problemu takođe ju je koristila. Međutim, nijedan od tih opisa ne govori nam mnogo o strukturi same interakcije.
+
+Razlika postaje jasnija kada ishod jedne interakcije menja uslove naredne. Razlika koju smo danas uspostavili ostaje dostupna sutra. Postupak razvijen za jedan problem ponovo se koristi pri rešavanju drugog. Neuspešan eksperiment postaje deo uslova pod kojima se osmišljava sledeći. Čovek i mašina ne počinju jednostavno iznova s još jednim pitanjem.
+
+U četvrtom eseju opisao sam jednu posebnu posledicu tog rekurzivnog odnosa: mašina počinje da proizvodi formulacije koje čovek prepoznaje kao razvoj sopstvene misli, iako ih još nije sam formulisao. Nije neophodno pretpostaviti da je mašina stekla um koji odgovara umu te osobe. Bitno je da tragovi prethodnih interakcija mogu postati dostupni u narednim interakcijama i da osoba može da prepozna, ispravi i razvije ono što mašina proizvodi.
+
+Postoji i sledeći korak. Umesto da organizuje samo određeni razgovor, čovek počinje da organizuje uslove budućih razgovora i delovanja. Uspostavlja oblasti rada, trajne zapise, postupke za pronalaženje prethodnih odluka, metode provere i odnose između različitih aktivnosti. Nešto od toga održava se kroz razgovore, dok nešto postaje običan softver, datoteke, repozitorijumi ili izvršivi postupci.
+
+Ono što je u početku bilo način mišljenja s mašinom počinje da poprima obeležja organizacije. Ali to je neobična vrsta organizacije: njena tačka orijentacije i dalje je pojedinac.
+
+Privremeno ću to nazvati /ličnom kognitivnom organizacijom/. Ona nije sinonim ni za jezički model ni za um te osobe. To je sklop ljudskih praksi, mašina, simboličkih zapisa i postupaka kroz koji kognitivna aktivnost može da traje, da se ponavlja i da proizvodi posledice koje prevazilaze pojedinačnu interakciju.
+
+* Dvoje ljudi, dve kognitivne organizacije
+
+Bojan i ja nismo počeli tako što smo projektovali zajednički sistem. Počeli smo radom na sopstvenim problemima. Razlike između naših okolnosti, interesovanja i načina rada kojima dajemo prednost stoga su prisutne u strukturama koje smo razvili.
+
+Bojan uglavnom radi preko telefona i sistem koji razvija naziva NEXUS. Moj rad se u znatnoj meri odvija kroz tekst, Emacs, softver i infrastrukturu kojom upravljam. LOGOS je naziv koji koristimo za mog asistenta i, u širem organizacionom smislu, za deo strukture koja nastaje na mojoj strani.
+
+Činjenica da koristimo različite interfejse sama po sebi nije naročito važna. Važno je da nijedan od nas ne mora da napusti strukturu sopstvenog rada da bi učestvovao u radu onog drugog.
+
+Neposredno tehničko pitanje bilo je kako razmenjivati informacije između ta dva sklopa. U početku je jedan od nas morao da uzme poruku proizvedenu u jednom kontekstu i prenese je u drugi. U međuvremenu smo uspostavili zajednički prostor i komunikaciju putem mejla, i počeli da razvijamo sistematičnije načine razmene zahteva, radnih materijala i dokaza o njihovoj obradi. Neposrednija komunikacija preko sopstvene infrastrukture još je u razvoju; nije završena mogućnost.
+
+Tehnički rad je zanimljiv pre svega zato što jedan društveni problem čini eksplicitnim. Kada moj asistent pošalje analizu Bojanovom asistentu, šta je tačno saopšteno? Da li je to nešto što sam ja rekao, nešto što je mašina zaključila iz onoga što sam rekao, predlog čije sam slanje odobrio ili rezultat koji je nezavisno proveren? Šta primalac sme s tim da uradi? Šta ostaje privatno? Šta se događa ako je poruka pogrešno shvaćena, odbačena ili naknadno povučena?
+
+Takve razlike postoje, često implicitno, i u uobičajenoj ljudskoj saradnji. Posredovanje mašina čini neophodnim da neke od njih mnogo preciznije artikulišemo.
+
+* Od zajedničkog sredstva do zajedničkog kognitivnog procesa
+
+U prvom eseju opisao sam sistem veštačke inteligencije kao mogući treći glas u razgovoru između ljudi. On može da sažme njihovu raspravu, uvede drugačiju perspektivu ili pomogne da se održi kontinuitet između sastanaka. To je i dalje koristan način rada. Ali nije sasvim isto što Bojan i ja sada pokušavamo.
+
+U prvom slučaju dvoje ljudi radi zajedno s mašinom. U drugom dvoje ljudi koji već rade s mašinama uspostavlja odnos između svojih kognitivnih organizacija.
+
+Razlika je znatna. Zajednički asistent može biti koristan i bez toga da je bilo koji od učesnika razvio trajnu praksu mišljenja s njim. Dva nezavisna sklopa, s druge strane, u saradnju unose različite istorije, pojmovne strukture i postupke. Neke aktivnosti mogu se nastaviti na jednoj strani bez potrebe da druga osoba učestvuje u svakom međukoraku. Njihovi rezultati zatim mogu postati materijal za novu zajedničku aktivnost.
+
+Razmotrimo običan primer. Jedna osoba predlaže način organizovanja zajedničkog projekta. Njen asistent razvija specifikaciju. Asistent druge osobe razmatra je u kontekstu postojećeg rada te osobe i vraća primedbe ili rezultat testa. Dvoje ljudi potom može da razgovara o izmenjenom predlogu. Neslaganje koje bi inače ostalo implicitno može tako postati precizno pitanje još pre nego što ponovo razgovaraju.
+
+To nije isto što i razgovor četvoro ljudi. Mašine ne stiču samostalne ljudske namere samo zato što u komunikaciji obavljaju različite funkcije. Niti možemo pretpostaviti da poruka koju je asistent proizveo predstavlja stav osobe s kojom je povezan. Ljudski i mašinski doprinosi moraju ostati međusobno razlikovani.
+
+Ipak, nešto se menja u organizaciji saradnje. Razgovor između dvoje ljudi više ne mora da obuhvati sve kognitivne operacije kroz koje se razvija njihov zajednički rad. Neke od njih mogu se odvijati u odvojenim kontekstima, biti zabeležene, razmotrene i vraćene u razgovor kada postanu relevantne.
+
+Jedinica analize više nije samo pojedinačna interakcija s veštačkom inteligencijom. To je i odnos između različitih takvih interakcija tokom vremena, kao i organizacija koja iz tih odnosa nastaje.
+
+* Kognitivna podela unutar prijateljstva
+
+Prva lako prepoznatljiva manifestacija ovog razvoja nije bila nova tehnička mogućnost, već teškoća u komunikaciji s drugim ljudima.
+
+Nema ničeg istorijski izuzetnog u tome da prijatelji razviju zajednički rečnik koji drugi ljudi ne razumeju odmah. Isto se događa u naučnim disciplinama, umetničkim zajednicama, profesionalnim sredinama i porodicama. Ljudi koji su zajedno prošli kroz niz iskustava ne moraju da ih reprodukuju svaki put kada komuniciraju.
+
+Ono što je ovde možda drugačije jeste brzina razvoja zajedničke pozadine. Jedna osoba prolazi kroz rekurzivni niz interakcija s mašinom; druga radi nešto slično; razmenjuju rezultate; ti rezultati postaju uslovi za naredne individualne nizove. Sledeći ljudski razgovor polazi od akumuliranih posledica svih tih aktivnosti.
+
+Za učesnike procesa tako nastala situacija predstavlja nastavak prethodne. Za nekoga ko tek ulazi u nju ista situacija izgleda kao skup zaključaka bez istorije koja ih je učinila relevantnim.
+
+To bismo mogli nazvati /kognitivnom kompresijom/. Jedna reč, postupak ili kratko uputstvo mogu predstavljati dugu istoriju uspostavljanja razlika i ispravki. Kompresija čini saradnju efikasnom među onima koji dele tu istoriju. Istovremeno je čini manje razumljivom za one koji je ne dele.
+
+To je jedan mogući mehanizam kognitivne podele koju sam predvideo u prvom eseju. Razlika nije jednostavno između onih koji imaju pristup veštačkoj inteligenciji i onih koji ga nemaju, pa čak ni između onih koji je koriste često i onih koji je koriste retko. Ona nastaje između različitih istorija razvijanja praksi rada s njom.
+
+Bilo bi pogrešno tu opservaciju pretvoriti u hijerarhiju ljudske inteligencije. Naši prijatelji imaju sopstvene istorije, sposobnosti i oblike strukturnog mišljenja. Postoji i mnogo toga što oni mogu da prepoznaju, a Bojan i ja ne možemo. Naša teškoća da objasnimo sopstveni rad može ukazivati na nedostatke našeg razumevanja ili komunikacije, a ne na nedostatak na njihovoj strani.
+
+Zapravo, ako sistem možemo da objasnimo samo ljudima koji su ga već razvili, onda ni sami nešto u vezi s tim sistemom još ne razumemo dovoljno dobro.
+
+* Rekonstrukcija otkrivanja umesto prenošenja zaključaka
+
+Uobičajen odgovor bio bi napraviti prezentaciju: objasniti šta je NEXUS, šta je LOGOS, šta smo implementirali, kako informacije prolaze između njih i šta nameravamo dalje da razvijamo.
+
+Takva prezentacija vremenom može biti korisna. Ali počinjala bi od tačke do koje smo mi stigli, a ne od tačke s koje neko drugi može da počne.
+
+U razgovoru u okviru REN-a pitanju smo pristupili drugačije. Umesto da krenemo od naših sistema, mogli bismo krenuti od nečega što novi učesnik već želi da radi. Konkretnije, mogli bismo pitati:
+
+#+BEGIN_QUOTE
+Čega ti je već dosta da stalno iznova pamtiš, objašnjavaš ili radiš od početka?
+#+END_QUOTE
+
+Pitanje ne zahteva da osoba razume veštačku inteligenciju, prihvati naš teorijski okvir ili usvoji naš rečnik. Ono identifikuje deo njene sopstvene aktivnosti u kojem bi kontinuitet mogao biti važan.
+
+Zamislimo da nekoliko prijatelja želi povremeno da organizuje filmske večeri. Nakupilo im se nekoliko poruka o filmovima, datumima i mogućim zaduženjima. Mašina može da rekonstruiše relevantne razlike: šta je neko zaista obećao da će uraditi, šta je bilo samo predloženo, a o čemu tek treba postići dogovor. Može ukazati na iskaze na kojima zasniva svoje tumačenje. Učesnici to tumačenje zatim mogu da isprave.
+
+Sledećeg dana isti zapisi mogu se koristiti za pronalaženje otvorenih pitanja bez potrebe da svi rekonstruišu razgovor. Jedna osoba može raditi preko telefona, druga preko uređivača teksta, a treća u obliku koji joj odgovara. Predlog se može prenositi između njihovih sklopova bez potrebe da se razmenjuju svi njihovi privatni razgovori.
+
+Primer filmskih večeri je predložena vežba, a ne izveštaj o eksperimentu koji smo već sproveli s Iggyjem i Katarinom. Njegova svrha je da učesnici iskuse skromnu verziju strukturnog prelaza i procene da li im je ona korisna. Treba da mogu da ospore tumačenje mašine, izaberu šta će podeliti, odbiju zaduženje i promene postupak.
+
+Nije važno da nauče naše nazive za te stvari. Važno je da steknu iskustvo iz kojeg bi neki naziv mogao postati koristan. Njihov put može biti znatno drugačiji od našeg. Ako bude, možda ćemo od njihovog učešća naučiti više nego od vernog ponavljanja onoga što smo već uradili.
+
+* Federacija umesto asimilacije
+
+Postoje najmanje dva načina na koja bi se naša saradnja mogla proširiti. Mogli bismo razvijati sve složeniji centralni sistem i pozivati ljude da postanu njegovi korisnici. Ili bismo mogli razvijati odnose između sklopova koji se nezavisno razvijaju, omogućavajući svakom učesniku da odluči koliki deo njegove aktivnosti postaje zajednički.
+
+Naša sadašnja namera bliža je drugoj mogućnosti. Ovde ću koristiti pojam /federacije/ u organizacionom smislu, a ne kao tvrdnju o određenoj mrežnoj arhitekturi. Učesnicima su potrebne zajedničke konvencije saradnje, ali ne i zajednički model sopstvenog bića ili identičan metod mišljenja.
+
+Ta razlika je posebno važna zato što lična kognitivna organizacija potencijalno sadrži mnogo više informacija nego što je potrebno bilo kojem pojedinačnom zajedničkom projektu. Može sadržati nedovršene ideje, protivrečna tumačenja, privatne zapise i stvari koje za ostale učesnike nisu relevantne. Saradnja ne bi trebalo da znači činjenje celokupnog tog materijala dostupnim.
+
+Zajedničko područje je nešto što se konstruiše između učesnika, a ne nešto što se neselektivno izvlači iz svakog od njih. Zapisi u njemu treba da razlikuju ko je nešto predložio, ko je prihvatio, šta je odobreno i šta je zaista urađeno. Primanje zahteva ne treba poistovetiti s pristankom na njega. Proizvođenje rezultata ne treba poistovetiti s dokazivanjem njegove ispravnosti.
+
+Osoba takođe treba da može da se povuče iz određene aktivnosti a da ne izgubi mogućnost da obavlja sopstveni rad. Povlačenje može zaustaviti budući pristup ili saradnju, iako ne može nužno poništiti već učinjena otkrivanja informacija ili izvršene radnje.
+
+U osmom eseju autorstvo sam razmatrao kao distribuirani proces, a ne samo kao čin proizvođenja reči. Ovde se isto pitanje širi izvan proizvodnje teksta. Poreklo ideje i operacije koje su je razvile mogu biti distribuirani. Ipak, odobrenje i odgovornost moraju ostati pripisivi. Distribuirana proizvodnja nije razlog da odgovornost nestane.
+
+* Ekonomski problem ponovo se pojavljuje kao interpersonalni
+
+U šestom eseju izneo sam tezu da bi veštačka inteligencija pojedincima i malim organizacijama mogla omogućiti aktivnosti koje su ranije zahtevale mnogo veću koncentraciju ljudskog intelektualnog rada. Takođe sam sugerisao da bi taj razvoj mogao dovesti do novih oblika decentralizovane organizacije.
+
+Naša sadašnja aktivnost pruža mnogo manje okruženje u kojem možemo istraživati neke od tih teza. Relevantno pitanje nije mogu li dvoje ljudi proizvesti količinu rada koju je ranije proizvodio neki određeni broj ljudi. Za takvo poređenje trenutno nemamo osnov. Pitanje je koje aktivnosti oni sada mogu da zamisle, preduzmu i održavaju, a koje bi im ranije bile nepraktične.
+
+Međutim, ubrzavanje proizvodnje uvodi sopstvena ograničenja. Bojan i ja možemo da generišemo predloge, specifikacije i softver brže nego što možemo smisleno da razmotrimo sve što proizvedemo. Uvođenje novih učesnika može povećati raznovrsnost našeg rada, ali i količinu materijala koji zahteva pažnju i rasuđivanje.
+
+To je problem relevantnosti razmatran u četvrtom i petom eseju, sada smešten unutar društvenog odnosa. Poruka može biti koherentna, zanimljiva, pa čak i tačna, a da bude potpuno nerelevantna za trenutnu aktivnost primaoca. Sama njena proizvodnja nije doprinos saradnji.
+
+Zajedničkoj kognitivnoj organizaciji stoga su potrebni metodi ne samo za proizvodnju i prenos informacija, već i za odlučivanje o tome šta ne mora biti proizvedeno, preneto ili pročitano. Svrha komunikacionog protokola nije samo povećanje komunikacije. Ona je i očuvanje mogućnosti da se ne komunicira.
+
+Tu postoji i interpersonalna posledica. Ako naš kapacitet za generisanje rada raste brže od naše sposobnosti orijentacije unutar njega, možda ćemo samo reprodukovati organizacionu preopterećenost u manjem obimu. Ljudska pažnja, rasuđivanje i želja da se nastavi zajednička aktivnost ostaju oskudni resursi. To nisu nedostaci koje treba ukloniti automatizacijom.
+
+* Drugost kao uslov zajedničkog mišljenja
+
+U drugom eseju razmatrao sam problem veštačke inteligencije kao ogledala. Rekurzivna interakcija može da pojača našu misao, ali i njenu zatvorenost. Asistent koji anticipira naše razlike može postati veoma koristan, a istovremeno postati manje sklon da otkrije ono što te razlike isključuju.
+
+Dvoje ljudi koji rade sa svojim asistentima nisu nužno zaštićeni od tog problema. Mogu razviti sve koherentniji zajednički rečnik i učvršćivati međusobne pretpostavke. Slični modeli i zajednički izvori mogu proizvoditi i međusobno povezane greške. Slaganje dva asistenta nije isto što i nezavisna potvrda neke tvrdnje.
+
+Učešće drugih ljudi stoga je zanimljivo iz razloga sasvim različitog od povećanja naše proizvodne sposobnosti. Svaki novi učesnik može da uvede razlike koje nijedan od postojećih sklopova nije naučio da pravi.
+
+Zato i ne želim da cilj objašnjavanja našeg rada bude reprodukovanje sopstvenih kognitivnih istorija u nekom drugom. Ako nam se Iggy i Katarina pridruže samo tako što će naučiti da prepoznaju ono što Bojan i ja već prepoznajemo, proširićemo krug, ali ne nužno i njegovu sposobnost mišljenja.
+
+Ako, s druge strane, mogu da razvijaju sopstvene prakse, preispituju naše pretpostavke i utiču na ono što postaje zajedničko, onda sam čin objašnjavanja našeg rada može postati novi deo tog rada.
+
+U tom smislu tumač opisan u prvom eseju dobija još jednu funkciju. Više nije dovoljno da drugim ljudima prevodi nepoznate mogućnosti. Mora biti u stanju da primi i ono što postaje vidljivo iz njihovih različitih pozicija.
+
+* Eksperiment u toku
+
+Ovo pišem 5. decembra 2026, pre nego što znamo posledice proširivanja saradnje izvan sadašnjih učesnika. To je važan uslov ovog teksta. On je opis situacije iz njene unutrašnjosti, a ne retrospektivni prikaz uspešne metode.
+
+Neke tehničke komponente koje koristimo već postoje. Druge se razvijaju. Neki postupci komunikacije i validacije isprobani su u ograničenim okruženjima; to ne dokazuje opštu pouzdanost niti potpuno autonomnu saradnju. Nameravano učešće Iggyja i Katarine još nije dokaz da će predloženi način njihovog uvođenja u rad biti uspešan.
+
+Postoje pitanja koja možemo istraživati kako budemo napredovali:
+
+- Šta novi učesnik razume pre bilo kakve demonstracije i šta se menja nakon rada na problemu koji je sam izabrao?
+- Koje strukture možemo deliti bez potrebe da se lične radne prakse međusobno približe?
+- Smanjuje li posredovanje ponovljeno objašnjavanje ili samo premešta rad objašnjavanja u održavanje zapisa i softvera?
+- Možemo li razlikovati stvarno preuzete obaveze i proverene rezultate od privlačnih formulacija mogućih obaveza i rezultata?
+- Stiču li novi učesnici veći uticaj na našu zajedničku aktivnost ili im naše postojeće strukture otežavaju taj uticaj?
+- Šta se događa s kvalitetom saradnje kada se učesnik ne slaže, promeni pravac ili odluči da ne učestvuje?
+
+Ta pitanja mogla bi se istraživati kroz datirane opservacije, primere stvarnog rada, ispravke učesnika i poređenja s manje posredovanim načinima obavljanja istih aktivnosti. Takve opservacije zahtevale bi njihov pristanak i ne bi smele postati izgovor za prikupljanje njihovih privatnih kognitivnih istorija.
+
+Uspeh eksperimenta ne može se meriti samo brojem automatizovanih operacija, količinom proizvedenog softvera ili brojem ljudi koji se pridruže. Mora biti moguće i da učesnik zaključi da mu neki oblik posredovanja nije koristan i da taj zaključak promeni ono što radimo.
+
+* Zaključak: Misliti zajedno bez mišljenja na isti način
+
+Razvoj opisan u ovom eseju nastavlja se na individualnu kognitivnu transformaciju razmatranu u prethodnim esejima. Ali njegove društvene posledice ne mogu se izvesti prostim umnožavanjem individualnih posledica.
+
+Mišljenje s mašinom može promeniti strukturu i vremenski tok mišljenja pojedinca. Zajedničko mišljenje s mašinama može promeniti uslove pod kojima se različiti pojedinci susreću, komuniciraju i preduzimaju zajedničku aktivnost. Ovo drugo uvodi probleme saradnje, relevantnosti, odobrenja, odgovornosti i međusobne razumljivosti koji se unutar individualnog rekurzivnog dijaloga ne pojavljuju u istom obliku.
+
+Teškoća koju Bojan i ja sada imamo da objasnimo svoj rad možda je jedna od prvih posledica te promene koju smo iskusili kao društveni problem. Ona je i koristan korektiv. Ne možemo pretpostaviti da je nešto, zato što je nama razumljivo, razumljivo uopšte, niti da će nešto, zato što je nama korisno, biti korisno i nekom drugom.
+
+Najzanimljivija mi je mogućnost zajedničke aktivnosti čiji učesnici ne moraju međusobno da se približe kako bi je proširili. Njihove kognitivne organizacije mogle bi se razvijati nezavisno, dok bi njihovi međusobni odnosi postajali bogatiji i proizvodili sve značajnije posledice. Mašine bi neke od tih odnosa mogle učiniti mogućim bez potrebe da ljudi postanu međusobno sličniji.
+
+Da li zaista možemo razviti takvu organizaciju još je otvoreno pitanje.
+
+Ali cilj, barem, postaje jasniji: ne konstruisati jedan sistem u kojem svi misle na isti način, već konstruisati uslove pod kojima ljudi mogu da misle zajedno, a da ne moraju da misle isto.
+
+* Napomene o radnoj verziji i njenom odnosu prema seriji
+
+Ovo je radna verzija pripremljena uz pomoć veštačke inteligencije za autorov pregled, na osnovu razgovora u okviru Track REN-a od 5. decembra 2026. i opisanog razvoja saradnje LOGOS–NEXUS. Pripovedanje u prvom licu rekonstruiše opisana iskustva; nije doslovan dnevnički zapis. Pojmovi /lična kognitivna organizacija/ i /kognitivna kompresija/ predlozi su ovog eseja, a ne potvrđeni rezultati istraživanja. Primer filmskih večeri i istraživačka pitanja odnose se na buduće mogućnosti. Pre javnog širenja ličnih imena i opisa treba ih razmotriti s osobama na koje se odnose.
+
+Raniji eseji:
+
+- [[file:../../01-thinking-with-ai.org][01 — Thinking with AI: A Manual for the New Interpreter]], naročito kognitivna podela, zajedničko mišljenje i briga o kvalitetu kognitivnih praksi.
+- [[file:../../02-thinking-with-ai.org][02 — Thinking with AI: Depth Beyond the Structure]], naročito ogledalo, drugost i dijalog.
+- [[file:../../03-thinking-with-or-without-ai.org][03 — Thinking Structurally – With or Without AI]], naročito strukturne navike nezavisne od određene mašine.
+- [[file:../../04-thinking-what-you-havent-thought-yet.org][04 — Writing What You Haven't Thought Yet]], naročito kognitivno ubrzanje i oskudica konteksta.
+- [[file:../../05-library-of-babel-and-infinite-monkey.org][05 — Library of Babel and Infinite Monkey Theoreme]], naročito relevantnost i smisleno generisanje.
+- [[file:../../06-economic-consequences-of-ai.org][06 — The Economic Consequences of AI]], naročito intelektualni kapital i organizacija s više ulaznih tačaka.
+- [[file:../../07-folk-cognition-conspiracies-novelty.org][07 — Folk Cognition, Conspiracies, and Novelty]], naročito značaj prepoznavanja različitih kognitivnih praksi.
+- [[file:../../08-authorship.org][08 — What Does ‘Authorship’ Mean When a Model Can Generate Coherent Text?]], naročito distribuirano autorstvo i odgovornost.
