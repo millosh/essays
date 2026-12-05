@@ -1,0 +1,478 @@
+#+TITLE: Thinking Together with Machines — From Individual Cognitive Amplification to Collective Cognitive Organization
+#+AUTHOR: Milos Rancic
+#+LANGUAGE: en
+#+OPTIONS: toc:nil
+#+DATE: 2026-12-05
+
+Development home: [[https://github.com/millosh/shs/tree/main/essays/thinking-with-machines][SHS — Thinking with Machines]]. Develop and revise the canonical SHS version first; the original essays repository is a publication mirror.
+
+* Introduction: A Problem I Did Not Anticipate
+
+For approximately half a year I have been developing a way of working
+with artificial intelligence that is increasingly different from what I
+would previously have called using a computer. During the last month,
+this process has accelerated considerably. In parallel, my friend Bojan
+has been developing his own way of working with AI. More recently, our
+individual developments have begun to converge into a common activity.
+
+We now face a peculiar problem. We want other friends, initially Iggy
+and Katarina, to join us. But explaining what they would be joining is
+becoming increasingly difficult. Bojan and I understand each other
+without having to explain many of the intermediate steps. The same
+explanation, given to somebody who has not undergone this process, is
+unlikely to have the same meaning.
+
+What makes this particularly interesting is that I can imagine myself
+on the other side of the conversation. Had somebody tried to explain
+all this to me six months ago, I suspect that they would have had much
+the same difficulty. Even a month ago, much of what we are doing now
+would have been substantially less intelligible to me.
+
+In the first essay of this series I wrote about an emerging cognitive
+divide and the new role of the interpreter. At that time, the question
+was primarily how to teach people to think structurally with AI. I now
+find myself encountering a related problem in practice, but at another
+level: how do people who have developed their own machine-mediated
+cognitive practices begin to think together, and how do others enter
+such a process once it is already in motion?
+
+* From Interaction to a Persistent Cognitive Practice
+
+A person who asks an AI system to write an email has used AI. A person
+who discusses a philosophical problem with it for several hours has
+also used AI. Neither description, however, tells us very much about
+the structure of the interaction.
+
+The difference becomes more apparent when the outcome of one
+interaction changes the conditions of the next. A distinction made
+today is retained tomorrow. A procedure developed for one problem is
+reused in another. A failed experiment becomes part of the conditions
+under which the next experiment is designed. The person and the
+machine do not simply start again with another question.
+
+In the fourth essay I described a particular consequence of this
+recursive relationship: the machine begins to produce formulations
+that the person recognizes as developments of their own thought,
+although they have not yet formulated them. It is not necessary to
+assume that the machine has acquired a mind corresponding to that of
+the person. What matters is that traces of previous interactions can
+be made available to subsequent ones, and that the person can recognize,
+correct and develop what the machine produces.
+
+There is a further step. Instead of organizing only a particular
+conversation, one begins to organize the conditions of future
+conversations and actions. One establishes areas of work, persistent
+records, procedures for recovering previous decisions, methods of
+verification and relations between different activities. Some of these
+are maintained through conversations; others become ordinary software,
+files, repositories or executable procedures.
+
+What was initially a way of thinking with a machine begins to acquire
+the characteristics of an organization. But it is an unusual kind of
+organization: its point of orientation is still an individual person.
+
+I will provisionally call this a /personal cognitive organization/.
+It is not a synonym for a language model, nor for the person's mind.
+It is an arrangement of human practices, machines, symbolic records
+and procedures through which cognitive activity can persist, recur
+and produce consequences beyond a single interaction.
+
+* Two People, Two Cognitive Organizations
+
+Bojan and I did not begin by designing a common system. We began by
+working on our own problems. The differences between our circumstances,
+interests and preferred ways of working are consequently present in
+the structures we have developed.
+
+Bojan primarily works through his phone and calls his developing system
+NEXUS. My own work takes place to a considerable extent through text,
+Emacs, software and the infrastructure I administer. LOGOS is the name
+we use for my assistant and, in a wider organizational sense, for part
+of the emerging arrangement on my side.
+
+The fact that we have different interfaces is relatively unimportant
+in itself. What is important is that neither of us has to abandon the
+structure of his own work in order to participate in the other's.
+
+The immediate technical question was how to exchange information
+between the two arrangements. Initially, one of us had to take a
+message produced in one context and deliver it to the other. We have
+since established a shared space and email-based communication, and
+have begun to develop more systematic ways of exchanging requests,
+artifacts and evidence of their processing. More direct communication
+through our own infrastructure is an ongoing development, not a
+completed capability.
+
+The technical work is interesting primarily because it makes a social
+problem explicit. When my assistant sends an analysis to Bojan's
+assistant, what exactly has been communicated? Is it something I have
+said, something the machine has inferred from what I have said, a
+proposal I have authorized it to transmit, or a result that has been
+independently verified? What may the recipient do with it? What remains
+private? What happens if it is misunderstood, rejected or subsequently
+withdrawn?
+
+Such distinctions are present, often implicitly, in ordinary human
+cooperation. Machine mediation makes it necessary to articulate some
+of them much more precisely.
+
+* From a Common Tool to a Common Cognitive Process
+
+In the first essay, I described an AI system as a possible third voice
+in a conversation between people. It could summarize their discussion,
+introduce another perspective or help maintain continuity across
+meetings. This remains a useful arrangement. But it is not quite what
+Bojan and I are now attempting.
+
+In the former case, two people work together with a machine. In the
+latter case, two people who already work with machines establish a
+relationship between their respective cognitive organizations.
+
+The difference is substantial. A common assistant can be useful
+without either participant having developed a persistent practice of
+thinking with it. Two independent arrangements, on the other hand,
+bring their different histories, conceptual structures and procedures
+into the cooperation. Some activities can continue on one side without
+requiring the other person to participate in every intermediate step.
+Their results can then become the material of a new common activity.
+
+Consider an ordinary example. One person proposes a way of organizing
+a shared project. Their assistant develops a specification. The other
+person's assistant examines it in the context of that person's existing
+work and returns objections or a test result. The revised proposal
+can subsequently be discussed by the two people. A disagreement that
+would otherwise have remained implicit may thus become a precise
+question before they speak again.
+
+This is not equivalent to four people talking to each other. The
+machines do not acquire independent human intentions merely because
+they perform distinguishable functions in the communication. Nor can
+one assume that a message produced by an assistant represents the
+position of the person with whom it is associated. The human and
+machine contributions have to remain distinguishable.
+
+Nevertheless, something changes in the organization of cooperation.
+The conversation between the two people need no longer contain all the
+cognitive operations through which their common work develops. Some of
+these operations can occur in separate contexts, be recorded, examined
+and brought back into the conversation when they become relevant.
+
+The unit of analysis is no longer just the individual interaction with
+AI. It is also the relation between different such interactions over
+time, and the organization that emerges from those relations.
+
+* The Cognitive Divide Within a Friendship
+
+The first manifestation of this development that we could easily
+recognize was not a new technical capability but a difficulty in
+communication with other people.
+
+There is nothing historically exceptional about friends developing a
+common vocabulary that other people do not immediately understand.
+The same thing occurs in scientific disciplines, artistic communities,
+professional environments and families. People who have undergone a
+series of experiences together no longer have to reproduce those
+experiences whenever they communicate.
+
+What may be different here is the rate at which the common background
+can develop. An individual works through a recursive sequence with a
+machine; another person does something similar; they exchange results;
+those results become the conditions for further individual sequences.
+The next human conversation starts from the accumulated consequences
+of all of these activities.
+
+For those participating in the process, the resulting situation is a
+continuation of the previous one. For somebody entering it, the same
+situation appears as a collection of conclusions without the history
+that made them relevant.
+
+We could call this /cognitive compression/. A word, a procedure or a
+short instruction can stand for a long history of distinctions and
+corrections. Compression makes cooperation efficient among those who
+share the history. It also makes that cooperation less intelligible
+to those who do not.
+
+This is a possible mechanism of the cognitive divide anticipated in
+the first essay. The distinction is not simply between those who have
+access to AI and those who do not, nor even between those who use it
+frequently and those who use it infrequently. It is between different
+histories of developing practices with it.
+
+It would be a mistake to transform this observation into a hierarchy
+of human intelligence. Our friends have their own histories,
+competences and forms of structural thinking. There are also many
+things they can recognize that Bojan and I cannot. Our difficulty in
+explaining our work may indicate deficiencies in our own understanding
+or communication rather than a deficiency on their side.
+
+Indeed, if we can only explain the system to people who have already
+developed it, then something about the system remains inadequately
+understood by us.
+
+* Reconstructing Discovery Rather Than Transmitting Conclusions
+
+The conventional response would be to produce a presentation: explain
+what NEXUS is, what LOGOS is, what we have implemented, how information
+flows between them and what we intend to develop next.
+
+Such a presentation could be useful eventually. But it would begin at
+the point at which we have arrived, rather than at a point from which
+somebody else could begin.
+
+In the REN discussion, we approached the question in a different way.
+Instead of starting with our systems, we could begin with something
+that a new participant already wants to do. More specifically, we
+could ask:
+
+#+BEGIN_QUOTE
+What are you already tired of having to remember, explain or do from
+the beginning again and again?
+#+END_QUOTE
+
+The question does not require the person to understand AI, agree with
+our theoretical framework or adopt our vocabulary. It identifies a
+part of their own activity for which continuity might matter.
+
+Imagine that several friends want to organize occasional film nights.
+They have accumulated a few messages about films, dates and possible
+responsibilities. A machine can reconstruct the relevant distinctions:
+what somebody actually promised to do, what was merely proposed and
+what has yet to be agreed upon. It can point to the statements on which
+its interpretation is based. The participants can then correct it.
+
+The next day the same records can be used to recover what remains open
+without asking everybody to reconstruct the conversation. One person
+can work from a phone, another through a text editor, and another in
+whatever form is convenient. A proposal can be passed between their
+arrangements without requiring that all their private conversations
+be shared.
+
+The film-night example is a proposed exercise, not an account of an
+experiment we have already conducted with Iggy and Katarina. Its
+purpose is to allow the participants to experience a modest version of
+the structural transition, and to decide whether it is useful to them.
+They should be able to challenge the machine's interpretation, choose
+what to share, decline an assignment and change the procedure.
+
+What matters is not that they learn our names for these things. It is
+that they acquire an experience from which a name might become useful.
+Their route may be quite different from ours. If it is, we may learn
+more from their participation than we would from a faithful imitation
+of what we have already done.
+
+* Federation Rather Than Assimilation
+
+There are at least two ways in which the enlargement of our cooperation
+could occur. We could develop an increasingly elaborate central system
+and invite people to become its users. Or we could develop relations
+between independently evolving arrangements, allowing each participant
+to determine how much of their activity becomes common.
+
+Our present intention is closer to the latter. I will use /federation/
+here in the organizational sense, not as a claim about a particular
+network architecture. The participants need common conventions for
+cooperation, but not a common model of themselves or an identical
+method of thinking.
+
+This distinction matters particularly because a personal cognitive
+organization potentially contains far more than the information needed
+for any single common project. It may contain unfinished ideas,
+contradictory interpretations, private records and matters that are
+irrelevant to the other participants. To cooperate should not mean to
+make the whole of this material accessible.
+
+The common domain is something constructed between participants, not
+something extracted indiscriminately from each of them. Its records
+should distinguish who proposed something, who accepted it, what was
+authorized and what was actually done. Receiving a request should not
+be mistaken for agreeing to it. Producing a result should not be
+mistaken for proving that the result is correct.
+
+A person should also be able to withdraw from a particular activity
+without losing the ability to conduct their own work. Withdrawal can
+stop future access or cooperation, although it cannot necessarily
+undo disclosures or actions that have already occurred.
+
+In the eighth essay I treated authorship as a distributed process
+rather than simply the act of producing words. Here the same question
+extends beyond textual production. The origins of an idea and the
+operations that developed it may be distributed. Authorization and
+responsibility must nonetheless remain attributable. Distributed
+production is not a reason for responsibility to disappear.
+
+* The Economic Problem Reappears as an Interpersonal One
+
+In the sixth essay I argued that AI might allow individuals and small
+organizations to perform activities that previously required much
+larger concentrations of human intellectual labor. I also suggested
+that this development might lead to new forms of decentralized
+organization.
+
+Our present activity provides a much smaller setting in which to
+investigate some of these propositions. The relevant question is not
+whether two people can produce the quantity of work formerly produced
+by some specified number of people. We have no basis for such a
+comparison at present. The question is which activities they can now
+conceive of, undertake and maintain that would previously have been
+impractical for them.
+
+But the acceleration of production introduces its own limits. Bojan
+and I can generate proposals, specifications and software more quickly
+than we can meaningfully examine all of them. Introducing further
+participants may increase the diversity of our work while also
+increasing the amount of material requiring attention and judgment.
+
+This is the problem of relevance discussed in the fourth and fifth
+essays, now located within a social relation. A message may be coherent,
+interesting and even correct while being entirely irrelevant to the
+recipient's present activity. Its production is not in itself a
+contribution to cooperation.
+
+A common cognitive organization consequently needs methods not only
+for producing and transferring information, but also for deciding
+what need not be produced, transferred or read. The purpose of a
+communication protocol is not simply to increase communication. It is
+also to preserve the possibility of not communicating.
+
+There is an interpersonal consequence here. If our capacity to generate
+work increases faster than our capacity to orient ourselves within
+it, we may simply reproduce organizational overload on a smaller
+scale. Human attention, judgment and the desire to continue a common
+activity remain scarce. They are not defects to be automated away.
+
+* Otherness as a Condition of Common Thought
+
+In the second essay I discussed the problem of the AI as a mirror.
+Recursive interaction can amplify our thought, but it can also amplify
+its closure. An assistant that anticipates our distinctions may become
+very useful while becoming less likely to expose what those
+distinctions exclude.
+
+Two people who work with their respective assistants are not necessarily
+protected from this problem. They may develop an increasingly coherent
+common vocabulary and reinforce each other's assumptions. Similar
+models and shared sources may also produce correlated errors. An
+agreement between two assistants is not equivalent to independent
+confirmation of a proposition.
+
+The participation of other people is consequently interesting for a
+reason quite different from increasing our productive capacity. Each
+new participant can introduce distinctions that neither of the existing
+arrangements has learned to make.
+
+This is also why I do not want the purpose of explaining our work to
+be the reproduction of our own cognitive histories in somebody else.
+If Iggy and Katarina join us only by learning to recognize what Bojan
+and I already recognize, we will have enlarged the circle without
+necessarily enlarging its capacity for thought.
+
+If, on the other hand, they can develop their own practices, challenge
+our assumptions and influence what becomes common, then the act of
+explaining our work may itself become a new part of that work.
+
+In that sense, the interpreter described in the first essay acquires
+another function. It is no longer sufficient to translate unfamiliar
+possibilities for other people. The interpreter must also be able to
+receive what becomes visible from their different positions.
+
+* An Experiment in Progress
+
+I am writing this on December 5, 2026, before we know the consequences
+of extending the cooperation beyond its present participants. That is
+an important condition of the text. It is a description of a situation
+from within it, not the retrospective account of a successful method.
+
+Some of the technical components we use already exist. Others are
+being developed. Some communication and validation procedures have
+been exercised in limited settings; that does not demonstrate general
+reliability or fully autonomous cooperation. The intended participation
+of Iggy and Katarina is not yet evidence that the proposed way of
+introducing them will work.
+
+There are questions we can investigate as we proceed:
+
+- What does a new participant understand before any demonstration,
+  and what changes after working on a problem of their own choosing?
+- Which structures can be shared without requiring the convergence of
+  personal working practices?
+- Does mediation reduce repeated explanation, or merely move the work
+  of explanation into the maintenance of records and software?
+- Can we distinguish actual commitments and verified results from
+  attractive formulations of possible ones?
+- Do the new participants acquire more influence over our common
+  activity, or do our existing structures make that influence harder?
+- What happens to the quality of cooperation when a participant
+  disagrees, changes direction or decides not to participate?
+
+These questions could be investigated through dated observations,
+examples of actual work, corrections made by the participants and
+comparisons with less mediated ways of doing the same things. Such
+observations would require their agreement and should not become a
+pretext for collecting their private cognitive histories.
+
+The success of the experiment cannot be measured only by the number of
+automated operations, the amount of software produced or the number of
+people who join. It must also be possible for a participant to conclude
+that a particular form of mediation is not useful, and for that
+conclusion to change what we do.
+
+* Conclusion: Thinking Together Without Thinking Alike
+
+The development described in this essay is continuous with the
+individual cognitive transformation discussed in the previous essays.
+But its social consequences cannot be deduced merely by multiplying
+the individual ones.
+
+Thinking with a machine can alter the structure and temporal course of
+an individual's thought. Thinking together with machines can alter the
+conditions under which different individuals encounter one another,
+communicate and undertake common activity. The latter introduces
+problems of cooperation, relevance, authorization, responsibility and
+mutual intelligibility that do not arise in quite the same form within
+an individual recursive dialogue.
+
+The difficulty Bojan and I now have in explaining our work is perhaps
+one of the first consequences of that change that we have experienced
+as a social problem. It is also a useful corrective. We cannot assume
+that because a development is intelligible to us it is intelligible
+in general, or that because it is useful to us it will be useful to
+somebody else.
+
+What I find most interesting is the possibility of a common activity
+whose participants do not have to approximate one another in order to
+extend it. Their cognitive organizations could develop independently,
+while their relations become richer and more consequential. The
+machines might make some of these relations possible without requiring
+that the people become more alike.
+
+Whether we can actually develop such an organization is still an open
+question.
+
+But the objective, at least, is becoming clearer: not to construct one
+system in which everybody thinks in the same way, but to construct
+conditions under which people can think together without having to
+think alike.
+
+* Notes on the draft and its relation to the series
+
+This is a working draft prepared with AI for the author's review, based
+on the December 5, 2026 Track REN discussion and the reported
+LOGOS–NEXUS collaboration. The first-person narrative reconstructs
+reported experience; it is not a verbatim diary. The conceptual terms
+/personal cognitive organization/ and /cognitive compression/ are
+proposals for this essay, not established research findings. The
+film-night example and research questions are prospective. Review the
+personal names and descriptions with the people concerned before
+public dissemination.
+
+Earlier essays (relative links assume placement in the existing
+thinking-with-machines directory):
+
+- [[file:01-thinking-with-ai.org][01 — Thinking with AI: A Manual for the New Interpreter]], particularly the cognitive divide, collaborative thinking and cognitive stewardship.
+- [[file:02-thinking-with-ai.org][02 — Thinking with AI: Depth Beyond the Structure]], particularly the mirror, otherness and dialogue.
+- [[file:03-thinking-with-or-without-ai.org][03 — Thinking Structurally – With or Without AI]], particularly structural habits independent of any specific machine.
+- [[file:04-thinking-what-you-havent-thought-yet.org][04 — Writing What You Haven't Thought Yet]], particularly cognitive acceleration and the scarcity of context.
+- [[file:05-library-of-babel-and-infinite-monkey.org][05 — Library of Babel and Infinite Monkey Theoreme]], particularly relevance and meaningful generation.
+- [[file:06-economic-consequences-of-ai.org][06 — The Economic Consequences of AI]], particularly intellectual capital and multi-entry organization.
+- [[file:07-folk-cognition-conspiracies-novelty.org][07 — Folk Cognition, Conspiracies, and Novelty]], particularly the importance of recognizing different cognitive practices.
+- [[file:08-authorship.org][08 — What Does ‘Authorship’ Mean When a Model Can Generate Coherent Text?]], particularly distributed authorship and responsibility.
